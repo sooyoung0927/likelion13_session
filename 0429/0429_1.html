@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <script src="0429_1.js" defer> </script>
+  <style>
+    body{
+    text-align: center;
+    }
+   input{
+    width:50%;
+  border: 1px solid black;}
+   select{width:50%;
+    border: 1px solid black;}
+   #submit{
+    width:50%;
+    background-color: lightgreen;
+    color:white;
+    border: 2px solid white;
+  }
+  .add{
+    text-align: left;
+    margin: 0 auto;
+    width:30%;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    display:flex;
+    flex-direction : column;
+  }
+  #delete{
+    align-self:flex-end;
+    border: 1px solid black; 
+    width:50px;
+  }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>자기소개</h1>
+    <div class="intro">
+    </div>
+
+    <form onsubmit="return false">
+     
+      <div class="form-group">
+        <label for="name">이름</label><br>
+        <input type="text" id="name" name="name" required  placeholder="이름을 입력하세요 "/><br>
+      </div>
+      <br>
+   
+      <div class="form-group">
+        <label for="age">나이</label><br>
+        <input type="age" id="age" name="age" required  placeholder="나이를 입력하세요 "/>
+      </div>
+      <br>
+   
+      <div class="form-group">
+        <label for="intro">자기소개 </label><br>
+        <input type="intro" id="intro" name="intro" required placeholder="자기소개를 입력하세요 "/>
+      </div>
+      <br>
+      <!-- <div class="form-group">
+        <select id="time" name="time" required>
+          <option value="">성별</option>
+          <option value="morning">여자 </option>
+          <option value="afternoon">남자 </option>
+        </select>
+      </div> -->
+<br>
+      <div class="form-group">
+        <button id="submit" type="submit">추가 </button>
+      </div>
+    </form>
+<br>
+<section>
+
+</section>
+    <!-- <div class="add">
+     <div> 이름:</div>
+     <div> 나이:</div>
+     <div> 자기소개:</div>
+     <button id="delete">삭제</button>
+    </div> -->
+
+     
+    </div>
+  </div>
+</body>
+</html>

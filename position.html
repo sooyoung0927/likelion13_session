@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="x-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>position</title>
+        <style>
+            main,section,article,div{
+                border: 1px solid black;
+                padding : 20px;
+            }
+            main{
+                background-color: yellow;
+                max-width:3000px;
+                height:3000px;
+                margin : 0 auto; /*좌우는 자동으로 같게 맞춘다다*/
+            }
+            section{
+                background-color: green;
+                position :absolute
+            }
+    
+            article {
+                background-color:pink;
+            }
+
+            div{ 
+                background-color: white;
+            }
+            .relative{
+                position: relative;
+                right:10px;
+            }
+            div.fixed{
+                position:fixed;
+                background-color: blue;
+
+            }
+        </style>
+    </head>
+    <body>
+       <main>
+        main
+        <section>
+            section
+            <article>
+                article
+                <div>static</div>
+                <div class="relative">relative</div>
+                <div>absolute</div>
+                <div class="fixed">fixed</div>
+                <div>sticky</div>
+            </article>
+        </section>
+       </main>
+    </body>
+</html>

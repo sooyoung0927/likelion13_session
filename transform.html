@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="x-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>transform,transition</title>
+        <style>
+        body{
+            margin:0;
+            padding:0;
+            background-color: lightgray;
+        }
+        .outline, .box{
+            width : 60px;
+            height : 60px;
+        }
+        .outline{
+            border : 3px solid yellow;
+            margin: 0 auto;
+            margin-top: 20px;
+        }
+        .box{
+            background-color: blue;
+        }
+        .box_1{
+            transition-property: width, height; /*width랑 height를 바꿔라*/
+            transition-duration: 2s; /*2초 동안 커져라*/
+            transition-delay: 1s; /*hover된지 1초 후에 실행해라*/ 
+            transition-timing-function: linear;
+        }
+        .box_1:hover{
+            width:200px;
+            height : 200px;
+        }
+        .box_2{
+            transform: scaleX(2);
+        }
+        .box_3{
+            transform: rotate(45deg);
+        }
+        .outlind_box_3{
+            perspective: 50px;
+        }
+        .box_4{
+            transform: skewX(15deg);
+        }
+        </style>
+    </head>
+    <body>
+       <div class="outline">
+        <div class="box box_1"></div>
+       </div>
+       <div class="outline">
+        <div class="box box_2"></div>
+       </div>
+       <div class="outline outlind_box_3">
+        <div class="box box_3"></div>
+       </div>
+       <div class="outline">
+        <div class="box box_4"></div>
+       </div>
+    </body>
+</html>

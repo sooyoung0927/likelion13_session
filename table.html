@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="x-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Table Style</title>
+        <style>
+            #movies{
+                border-collapse: collapse;
+                width: 100%;
+            }
+            #movies td,
+            #movies th{
+                border: 1px solid rgb(0, 0, 0);
+                padding: 8px;
+            }
+            #movies th{
+                padding-top:12px;
+                padding-bottom: 12px;
+                text-align:left;
+                background-color: green;
+                color:white;
+            }
+            #movies tr:hover{
+                background-color: rgb(185, 185, 185);
+            }
+            #movies tr:nth-child(even){
+                background-color: rgb(209, 209, 209);
+            }
+        </style>
+    </head>
+    <body>
+        <table id="movies">
+            <tr>
+                <th>영화</th>
+                <th>상영시간</th>
+                <th>개봉봉</th>
+            </tr>
+            <tr>
+                <td>블랙핑크 더 무비</th>
+                <td>100분</td>
+                <td>2021.08.04개봉</td>
+            </tr>
+            <tr>
+                <td>정글 크루즈</td>
+                <td>127분</td>
+                <td>2021.07.28개봉</td>
+            </tr>
+            <tr>
+                <td>보스 베이비</td>
+                <td>107분</td>
+                <td>2021.07.28개봉</td>
+            </tr>
+            <tr>
+                <td>더 수어사이드</td>
+                <td>132분</td>
+                <td>2021.08.04개봉</td>
+            </tr>
+            <tr>
+                <td>블랙 위도우</td>
+                <td>134분</td>
+                <td>2021.09.27개봉</td>
+            </tr>
+            <tr>
+                <td>방법-재차의의</td>
+                <td>109분</td>
+                <td>2021.03.08개봉</td>
+            </tr>
+            </table>
+    </body>
+</html>
